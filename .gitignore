@@ -1,0 +1,13 @@
+/.venv/
+/.pip-cache/
+/downloads/
+/browser_profiles/
+/logs/
+/publisher.local.json
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env*
+*credentials*.json
+*client_secret*.json
+*token*.json
